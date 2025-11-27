@@ -1,31 +1,28 @@
 # Python
 __pycache__/
 *.py[cod]
-*.pyo
-*.pyd
-.Python
+*.egg-info/
+dist/
+build/
 env/
 venv/
 .venv/
-build/
-dist/
-*.egg-info/
+*.egg
 
-# OS/editor
-.DS_Store
-Thumbs.db
-.vscode/
-.vs/
-
-# Env & logs
-.env
-*.log
-
-# SQLite databases
-evaluations.db
-*.sqlite
-*.sqlite3
-
-# Flask/instance
+# Flask
 instance/
+*.db
+*.sqlite
 
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# OS
+Thumbs.db
+.env
+.env.local
